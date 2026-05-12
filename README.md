@@ -1,5 +1,5 @@
 
-# laptop battery health assistane manager
+# laptop battery health assistant manager
 
 This bash script maintains laptop battery health. The script monitors the laptop's battery and makes decisions. When the battery reaches 80%, the script will offer to hibernate, a condition that protects the battery when stored for extended periods of time without use.
 
