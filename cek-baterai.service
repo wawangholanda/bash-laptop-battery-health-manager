@@ -1,0 +1,8 @@
+[Unit]
+Description=Cek Baterai dan Hibernate
+
+[Service]
+ExecStart= /home/teachme/Documents/baterai/matikan-laptop.sh
+# Penting: Beri tahu systemd di mana display-nya
+Environment=DISPLAY=:0
+Environment=XAUTHORITY=/home/teachme/.Xauthority

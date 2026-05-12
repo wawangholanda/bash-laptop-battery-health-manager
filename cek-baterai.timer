@@ -1,0 +1,11 @@
+[Unit]
+Description=Jalankan Cek Baterai setiap menit
+
+[Timer]
+# Jalankan 1 menit setelah login
+OnBootSec=1min
+# Jalankan ulang setiap 1 menit
+OnUnitActiveSec=1min
+
+[Install]
+WantedBy=timers.target
